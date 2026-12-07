@@ -11,6 +11,9 @@ on:
       - 'package.json'
       - 'bun.lock'
 
+permissions:
+  contents: read
+
 jobs:
   update-screenshots:
     # Extra safety: don't run if triggered by bot's own commits

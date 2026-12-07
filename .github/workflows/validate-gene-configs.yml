@@ -7,11 +7,16 @@ on:
       - 'packages/core/src/gene-config/**'
       - 'scripts/validate-gene-configs.ts'
 
+permissions:
+  contents: read
+
 jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
 
       - uses: oven-sh/setup-bun@v2
 
